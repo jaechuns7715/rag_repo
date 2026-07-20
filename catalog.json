@@ -64,10 +64,13 @@
       "description": "KISA 등 공개 가이드 중 문서별 재배포 조건을 통과한 자료"
     },
     {
-      "id": "food-nutrition-foundation", "name": "식품·영양 기초 데이터", "category": "영양",
-      "tier": "recommended", "delivery": "download", "availability": "build_ready", "estimated_mb": 10,
+      "id": "food-nutrition-foundation", "name": "USDA 식품·영양 기초 데이터", "category": "영양",
+      "tier": "recommended", "delivery": "download", "availability": "available", "estimated_mb": 1,
+      "version": "2026.4.0", "release_date": "2026-04-30", "size_bytes": 231929,
+      "download_url": "https://raw.githubusercontent.com/jaechuns7715/rag_repo/main/packs/food-nutrition-foundation-2026.4.0.zip",
+      "sha256": "f836e00c83d917a00e1ecbea74a0d5a918e730f30cdb1fce51831b73390e363d",
       "candidate_licenses": ["CC0-1.0"],
-      "description": "USDA FoodData Central Foundation Foods 중심 경량판"
+      "description": "USDA FoodData Central Foundation Foods 2026-04, 식품 363건·영양성분 원문값"
     },
     {
       "id": "biomedical-hypertension-oa", "name": "고혈압 공개 논문", "category": "의학 논문",

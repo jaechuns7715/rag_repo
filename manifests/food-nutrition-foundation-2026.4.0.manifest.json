@@ -1,0 +1,16 @@
+{
+  "pack_id": "food-nutrition-foundation",
+  "version": "2026.4.0",
+  "filename": "food-nutrition-foundation-2026.4.0.zip",
+  "sha256": "f836e00c83d917a00e1ecbea74a0d5a918e730f30cdb1fce51831b73390e363d",
+  "size_bytes": 231929,
+  "document_count": 20,
+  "food_count": 363,
+  "source_item_count": 395,
+  "null_item_count": 32,
+  "source": {
+    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_json_2026-04-30.zip",
+    "sha256": "186e988ec542e913f51ef62b86a47758e8cdd0d1dc3889e7b055581f3c09c77a",
+    "release": "2026-04-30"
+  }
+}

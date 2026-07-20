@@ -1,0 +1,7 @@
+# Source data and local build products never belong in the public repository.
+sources/
+staging/
+dist/
+*.pem
+*.key
+.env
