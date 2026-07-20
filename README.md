@@ -25,7 +25,11 @@ ZIP 내부 문서 해시, 경로 안전성, 라이선스 허용목록과 공식 
   - CC0-1.0
   - 원본 영문명과 수치 보존, 한국어 검색 보조어 및 안전 안내 추가
 
-## 원격 카탈로그 설정
+## 원격 카탈로그
+
+NOVON 제품은 기본적으로 아래 공식 GitHub 카탈로그를 조회하고, 네트워크가
+없거나 GitHub에 연결할 수 없으면 설치파일에 포함된 카탈로그로 돌아갑니다.
+별도 운영 서버를 사용할 때만 환경변수로 주소를 재정의합니다.
 
 ```text
 NOVON_KNOWLEDGE_CATALOG_URL=https://raw.githubusercontent.com/jaechuns7715/rag_repo/main/catalog.json
