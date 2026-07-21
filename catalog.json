@@ -5,7 +5,7 @@
   "packs": [
     {
       "id": "novon-core-guide", "name": "NOVON 사용·문제해결 가이드", "category": "제품 도움말",
-      "tier": "core", "delivery": "bundled", "availability": "planned", "estimated_mb": 3,
+      "tier": "core", "delivery": "bundled", "availability": "available", "estimated_mb": 3,
       "candidate_licenses": ["LicenseRef-NOVON-Owned"],
       "description": "오프라인 명령, 모듈 사용법, 오류 해결, 개인정보·지식팩 안내"
     },
